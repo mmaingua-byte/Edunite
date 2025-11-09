@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edunite | Book a Session</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo"><a href="index.html" class="logo-link">Edunite</a></h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tutors.html">Tutors</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="book.html" class="active">Book</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero book-hero">
+      <div class="hero-text">
+        <h2>Schedule Your Personalized Tutoring Session</h2>
+        <p>Choose the subject, date, and format to get the guidance you need to excel.</p>
+      </div>
+    </section>
+
+    <form id="bookForm" class="book-form">
+      <label>Name: <input type="text" name="name" required></label>
+      <label>Email: <input type="email" name="email" required></label>
+      <label>Subject: <input type="text" name="subject" required></label>
+      <label>Date: <input type="date" name="date" required></label>
+      <label>Modality:
+        <select name="modality" required>
+          <option value="">Select one</option>
+          <option>In-person</option>
+          <option>Online</option>
+        </select>
+      </label>
+      <label>Additional Notes:
+        <textarea rows="4" name="notes" placeholder="Include any details or preferred topics..."></textarea>
+      </label>
+      <button type="submit" class="btn">Submit Request</button>
+    </form>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="tutors.html">Tutors</a>
+        <a href="resources.html">Resources</a>
+        <a href="book.html">Book</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="social-links">
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+        <a href="https://facebook.com" target="_blank">Facebook</a>
+        <a href="https://twitter.com" target="_blank">Twitter</a>
+      </div>
+      <p>&copy; 2025 Edunite | Let's Learn Together</p>
+    </div>
+  </footer>
+</body>
+</html>
+
+
+
+
